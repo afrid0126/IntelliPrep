@@ -35,7 +35,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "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")
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 
 
 # ─── MASTER PROMPT ───
