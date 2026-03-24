@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { Search, Bell, LayoutDashboard, BookOpen, CalendarDays, Dumbbell, BarChart3, Upload, Brain, FileSearch, Users, CreditCard } from 'lucide-react';
+import { Search, Bell, LayoutDashboard, BookOpen, CalendarDays, Dumbbell, BarChart3, Upload, Brain, FileSearch, Users, CreditCard, Sun, Moon } from 'lucide-react';
+import { useTheme } from '../context/ThemeContext';
 
 const navItems = [
   { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
