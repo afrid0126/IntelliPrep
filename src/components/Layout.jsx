@@ -22,6 +22,7 @@ const moreItems = [
 ];
 
 export default function Layout() {
+  const { theme, toggleTheme } = useTheme();
   return (
     <div className="app-layout">
       {/* ─── SIDEBAR ─── */}
@@ -95,6 +96,13 @@ export default function Layout() {
               <span className="ai-status-dot"></span>
               AI Active
             </div>
+            <button
+              className="theme-toggle-btn"
+              onClick={toggleTheme}
+              title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            >
+              {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
+            </button>
             <button className="notification-btn">
               <Bell size={18} />
             </button>
@@ -108,3 +116,4 @@ export default function Layout() {
     </div>
   );
 }
+

@@ -8,6 +8,8 @@ from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import Optional
+from dotenv import load_dotenv
+load_dotenv()
 
 from database import (
     init_db, get_db,
@@ -35,7 +37,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-GROQ_API_KEY = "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"
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 
 
 # ─── MASTER PROMPT ───
