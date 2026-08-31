@@ -262,7 +262,7 @@ This project is licensed under the **MIT License**.
 ---
 
 <p align="center">
-  Built with ❤️ at <b>Malla Reddy University</b> · Hackathon 2026
+  Built with ❤️ at <b>IQOO </b> · Hackathon 2026
 </p>
 <p align="center">
   <a href="https://github.com/afrid0126/IntelliPrep">⭐ Star this repo if it helped you!</a>
