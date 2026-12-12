@@ -26,4 +26,12 @@
     "globals": "^17.4.0",
     "vite": "^8.0.1"
   }
+  
+"scripts": {
+  "dev": "vite",
+  "build": "node ./node_modules/vite/bin/vite.js build",
+  "lint": "eslint .",
+  "preview": "vite preview"
+}
+
 }
